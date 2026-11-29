@@ -30,14 +30,14 @@
     }
 
     /* Typografie */
-    body {
+    .bodyStyleguide {
         font-family: var(--podcast-primary-font);
     }
-    h1 {
+    .podcastH1 {
         font-family: var(--podcast-header-font);
         background-color: var(--podcast-primary-color);
     }
-    p, figcaption {
+    .podcastText, figcaption {
         font-family: var(--podcast-primary-font);
     }
 
